@@ -9,7 +9,7 @@ import Navbar from "./component/Navbar/Navbar"
 import PartnerShip from "./component/PartnerShip/PartnerShip"
 import Problem from "./component/Problem/Problem"
 import Solution from "./component/Solution/Solution"
-import Team from "./component/Team/Team"
+// import Team from "./component/Team/Team"
 import Technology from "./component/Technology/Technology"
 
 function App() {
@@ -24,7 +24,7 @@ function App() {
     <Technology />
     <DataSet />
     <Impact />
-    <Team />
+    {/* <Team /> */}
     <PartnerShip />
     <Cta />
     <About />
